@@ -62,7 +62,7 @@ The current PBRA agent is a prototype. Its process and network history depends o
 | **Machine learning and data** | Python, XGBoost, feature engineering, model evaluation, PostgreSQL, NVD |
 | **Computer vision** | Ingredient recognition, Roboflow |
 | **Backend and APIs** | TypeScript, Node.js, NestJS, REST APIs, JWT, SQL Server |
-| **Systems and tooling** | Go, Windows, Ubuntu, Linux, shell scripting, Git, Docker, OpenSearch |
+| **Systems and tooling** | Go, Windows, Ubuntu, shell scripting, Git, Docker, OpenSearch |
 
 ### Machine-learning model
 
