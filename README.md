@@ -62,7 +62,7 @@ The current PBRA agent is a prototype. Its process and network history depends o
 | **Machine learning and data** | Python, XGBoost, feature engineering, model evaluation, PostgreSQL, NVD |
 | **Computer vision** | Ingredient recognition, Roboflow |
 | **Backend and APIs** | TypeScript, Node.js, NestJS, REST APIs, JWT, SQL Server |
-| **Systems and tooling** | Go, Windows, Ubuntu, shell scripting, Git, Docker, OpenSearch |
+| **Systems and tooling** | Go, Windows, Ubuntu, Git, Docker, OpenSearch |
 
 ### Machine-learning model
 
@@ -70,7 +70,7 @@ The current PBRA agent is a prototype. Its process and network history depends o
 
 ## Education
 
-**Bachelor of Information Technology** · Saigon Technology University (STU)  
+**Bachelor of Engineering in Information Technology** · Saigon Technology University (STU)  
 September 2023 – September 2027 (expected)
 
 Relevant coursework: Cybersecurity, Computer Networks, Machine Learning, Database Systems, and Artificial Intelligence.
