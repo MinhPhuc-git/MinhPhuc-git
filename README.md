@@ -24,7 +24,7 @@ My current work combines endpoint telemetry, vulnerability data, and practical i
 
 ## Featured research — CVE exploitation-risk prediction
 
-**[Prioritize Vulnerability Exploitation](https://github.com/MinhPhuc-git/Prioritize_Vulnerability_Exploitation)**
+**Prioritize Vulnerability Exploitation**
 
 *Machine Learning-Based Vulnerability Exploitation-Risk Prediction*
 
@@ -47,9 +47,9 @@ The model produces research estimates to help prioritize review. A score alone d
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [**CrystaL-Agent — PBRA**](https://github.com/MinhPhuc-git/CrystaL-Agent) | Active development of a Windows agent that collects event-log, process, and network observations and supports process timeline investigation. | Go · Windows Event Log · Sysmon · JSON |
-| [**Prioritize Vulnerability Exploitation**](https://github.com/MinhPhuc-git/Prioritize_Vulnerability_Exploitation) | Research project for estimating vulnerability exploitation risk and supporting prioritization. | Python · XGBoost · PostgreSQL · NestJS · Wazuh |
-| [**GreenFood**](https://github.com/MinhPhuc-git/GreenFood) | Computer-vision project for recognizing ingredients with Roboflow. | Computer Vision · Roboflow |
+| **CrystaL-Agent — PBRA** | Active development of a Windows agent that collects event-log, process, and network observations and supports process timeline investigation. | Go · Windows Event Log · Sysmon · JSON |
+| **Prioritize Vulnerability Exploitation** | Research project for estimating vulnerability exploitation risk and supporting prioritization. | Python · XGBoost · PostgreSQL · NestJS · Wazuh |
+| **GreenFood** | Computer-vision project for recognizing ingredients with Roboflow. | Computer Vision · Roboflow |
 
 The current PBRA agent is a prototype. Its process and network history depends on the events collected and retained by the agent.
 
@@ -66,7 +66,7 @@ The current PBRA agent is a prototype. Its process and network history depends o
 
 ### Machine-learning model
 
-[**Score Improvement Recommender**](https://github.com/MinhPhuc-git/Score-Improvement-Recommender) is a small, early-stage model that suggests ways a student could improve their score.
+**Score Improvement Recommender** is a small, early-stage model that suggests ways a student could improve their score.
 
 ## Education
 
